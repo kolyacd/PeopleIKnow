@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.p12
+*.mobileprovision
+*.jks
+credentials.json
+.DS_Store
+mobile/ios/
+mobile/android/
